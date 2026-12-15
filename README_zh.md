@@ -57,7 +57,8 @@ func main() {
 ```go
     // 构造请求体
 	req := UnimailReq{
-		// From:        "通知",
+        // From:      "发件邮箱(不能乱写, 可空)",
+		// Nickname:        "昵称",
 		Receivers:   []string{"收件人,数组, 可以多个收件人"},
     	// Cc:          "",
 		// Bcc:         "",

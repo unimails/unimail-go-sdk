@@ -57,7 +57,8 @@ func main() {
 ```go
     // Gen req
 	req := UnimailReq{
-		// From:        "Notice",
+        // From:   "sender by email"
+		// Nickname:        "Notice",
 		Receivers:   []string{"receiver"},
     	// Cc:          "",
 		// Bcc:         "",

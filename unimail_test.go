@@ -31,7 +31,7 @@ func TestCheckConnection(t *testing.T) {
 func TestSendEmail(t *testing.T) {
 	c := New(key)
 	req := UnimailReq{
-		From:        "Demo",
+		Nickname:    "Demo",
 		Cc:          "",
 		Bcc:         "",
 		Receivers:   []string{"email1@gmail.com", "email2@gmail.com"},

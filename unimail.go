@@ -131,6 +131,9 @@ func (c *unimail) SendEmail(req UnimailReq) (result Result) {
 	if req.From != "" {
 		bodyWriter.WriteField("from", req.From)
 	}
+	if req.Nickname != "" {
+		bodyWriter.WriteField("nickname", req.Nickname)
+	}
 	if req.Route != "" {
 		bodyWriter.WriteField("route", req.Route)
 	}

@@ -9,7 +9,7 @@ import (
 	"time"
 )
 
-const UNIMAIL_VERSION = "1.1.0"
+const UNIMAIL_VERSION = "1.2.0"
 
 const DOMAIN = "https://uniapi.allcloud.top/unimail"
 
@@ -23,7 +23,8 @@ var supportLang = []string{"en", "zh", "vi", "id", "gu", "th"}
 // UnimailReq 发送邮件请求体
 type UnimailReq struct {
 	Route       string            `json:"route,omitempty"`       // 路由(可空)
-	From        string            `json:"from,omitempty"`        // 昵称(可空)
+	From        string            `json:"from,omitempty"`        // 发件人
+	Nickname    string            `json:"nickname,omitempty"`    // 昵称(可空)
 	Receivers   []string          `json:"receivers,omitempty"`   // 收件人(必填)
 	Cc          string            `json:"cc,omitempty"`          // 抄送(可空)
 	Bcc         string            `json:"bcc,omitempty"`         // 密送(可空)
