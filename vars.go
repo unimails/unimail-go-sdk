@@ -9,7 +9,7 @@ import (
 	"time"
 )
 
-const UNIMAIL_VERSION = "1.2.0"
+const UNIMAIL_VERSION = "1.3.0"
 
 const DOMAIN = "https://uniapi.allcloud.top/unimail"
 
@@ -32,6 +32,7 @@ type UnimailReq struct {
 	TxtContent  string            `json:"txtContent,omitempty"`  // 文本内容(和htmlContent至少填一个)
 	HtmlContent string            `json:"htmlContent,omitempty"` // HTML内容(和txtContent至少填一个)
 	Attachments []EmailAttachment `json:"attachments,omitempty"` // 附件(可空)
+	Meta        map[string]string `json:"meta,omitempty"`        // 元数据(可空)
 }
 
 // EmailAttachment 邮件附件

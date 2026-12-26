@@ -22,7 +22,7 @@ unimail 的 go 语言 sdk, 快速集成到你的项目
 - 安装
 
 ```shell
-go get github.com/i-curve/unimail-go-sdk
+go get github.com/unimails/unimail-go-sdk
 ```
 
 - 初始化客户端
@@ -37,7 +37,7 @@ package main
 import (
 	"fmt"
 
-	unimailGo "github.com/i-curve/unimail-go-sdk"
+	unimailGo "github.com/unimails/unimail-go-sdk"
 )
 
 // 输入你的key
@@ -65,6 +65,7 @@ func main() {
 		Subject:     "test email", // 主题
 		TxtContent:  "common attachment email test", // htmlContext和txtContext二选一即可
 		HtmlContent: "<h1>common attachment email test this is a test <span style=\"font-size: 20px\">email 2</span></h1>",
+		Meta:        map[string]string{"key": "value"}, // 可选元数据
 	}
     // 添加文件附件
 	req.AppendFile("attach1.txt", "./textAttachment.txt")
@@ -127,4 +128,4 @@ sdk 默认返回的 msg 为中文
 
 - 提示
 
-如果想要使用 unimail sdk, 请通过邮件联系作者 i-curve@qq.com
+如果想要使用 unimail sdk, 请通过邮件联系作者 admin@allcloud.top

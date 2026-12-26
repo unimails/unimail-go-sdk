@@ -22,7 +22,7 @@ This is a Go SDK for Unimail. Quickly integrate into your project.
 - install
 
 ```shell
-go get github.com/i-curve/unimail-go-sdk
+go get github.com/unimails/unimail-go-sdk
 ```
 
 - init a unimail client
@@ -37,7 +37,7 @@ package main
 import (
 	"fmt"
 
-	unimailGo "github.com/i-curve/unimail-go-sdk"
+	unimailGo "github.com/unimails/unimail-go-sdk"
 )
 
 // please input your key here
@@ -65,6 +65,7 @@ func main() {
 		Subject:     "test email", //
 		TxtContent:  "common attachment email test", // htmlContext和txtContext二选一即可
 		HtmlContent: "<h1>common attachment email test this is a test <span style=\"font-size: 20px\">email 2</span></h1>",
+		Meta:        map[string]string{"key": "value"}, // optional metadata
 	}
     // add file attachment
 	req.AppendFile("attach1.txt", "./textAttachment.txt")
@@ -127,4 +128,4 @@ if you want to support other language, please open a issue.
 
 - tips
 
-> If you want to use this SDK, please contact the author via i-curve@qq.com.
+> If you want to use this SDK, please contact the author via admin@allcloud.top

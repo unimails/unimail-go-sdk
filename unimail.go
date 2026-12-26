@@ -150,6 +150,9 @@ func (c *unimail) SendEmail(req UnimailReq) (result Result) {
 	if req.HtmlContent != "" {
 		bodyWriter.WriteField("htmlContent", req.HtmlContent)
 	}
+	for key, value := range req.Meta {
+		bodyWriter.WriteField(fmt.Sprintf("meta[%s]", key), value)
+	}
 	for id, attachment := range req.Attachments {
 		bodyWriter.WriteField(fmt.Sprintf("attachments[%d].name", id), attachment.Name)
 		if attachment.FileAttachment != nil {
